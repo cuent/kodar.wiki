@@ -1,0 +1,1 @@
+The aim of this application is to discover potential areas of knowledge and similar research areas based on keywords of research papers.
